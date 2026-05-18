@@ -1,0 +1,64 @@
+.filters-container {
+  padding: 1.5rem;
+  position: sticky;
+  top: 90px;
+}
+
+.filters-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.filters-title::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 1.25rem;
+  background-color: var(--primary);
+  border-radius: 2px;
+}
+
+.filter-group {
+  margin-bottom: 1.5rem;
+}
+
+.filter-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-muted);
+}
+
+.select-wrapper {
+  position: relative;
+}
+
+.select-wrapper::after {
+  content: '▼';
+  font-size: 0.7rem;
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.filter-group select {
+  width: 100%;
+  appearance: none;
+  cursor: pointer;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  font-weight: 500;
+}
+
+.filter-group select:hover {
+  border-color: var(--text-muted);
+}

@@ -1,0 +1,241 @@
+.details-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  transition: color 0.3s;
+  width: fit-content;
+  background-color: var(--surface);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--border);
+}
+
+.back-btn:hover {
+  color: var(--text);
+  border-color: var(--text-muted);
+}
+
+.details-header {
+  padding: 2.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.details-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, var(--primary), var(--danger));
+}
+
+.header-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.details-logo-wrapper {
+  width: 88px;
+  height: 88px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  padding: 0.5rem;
+  background-color: #fff;
+  flex-shrink: 0;
+}
+
+.details-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.header-main-info {
+  flex: 1;
+}
+
+.details-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.details-company {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.company-icon {
+  color: var(--primary);
+}
+
+.save-btn-large {
+  color: var(--text-muted);
+  background: var(--bg);
+  padding: 0.75rem;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+}
+
+.save-btn-large .icon-saved {
+  color: var(--primary);
+  fill: var(--primary-glow);
+}
+
+.details-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--text);
+  font-size: 1.05rem;
+}
+
+.meta-icon {
+  color: var(--text-muted);
+}
+
+.action-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.action-buttons-group {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.prep-btn-large {
+  padding: 1rem 2.5rem;
+  font-size: 1.125rem;
+  background: linear-gradient(135deg, hsla(243, 82%, 60%, 0.1), transparent);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.prep-btn-large:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.apply-btn-large {
+  padding: 1rem 2.5rem;
+  font-size: 1.125rem;
+}
+
+.details-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+.content-section {
+  padding: 2.5rem;
+}
+
+.content-section h2 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+}
+
+.description-text {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.section-subtitle {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  margin-top: 2.5rem;
+  color: var(--text);
+}
+
+.skills-container-large {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skill-badge-large {
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  border: 1px solid var(--border);
+}
+
+.company-card {
+  padding: 2rem;
+  position: sticky;
+  top: 90px;
+}
+
+.company-card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.company-desc {
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.full-width {
+  width: 100%;
+}
+
+@media (max-width: 992px) {
+  .details-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-top {
+    flex-direction: column;
+  }
+  .action-row {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: stretch;
+  }
+}
